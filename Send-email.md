@@ -1,4 +1,4 @@
-The file of this code is in [MailSender.py](https://github.com/vovapasko/TextParser2/blob/master/tools/MailSender.py) It takes all important data from res/credentials.xml. The main fields initializer uses get_data_from_cred(key, subroot) function from tools.py Please note that if there is no value to the key in credentials.xml, so just the value of the key will be returned as a result and you probably will get the connection error.
+The file of this code is in [MailSender.py](https://github.com/vovapasko/TextParser2/blob/master/tools/MailSender.py) It takes all important data from res/credentials.xml. The main fields initializer uses get_data_from_cred(key, subroot) function from tools.py. **Please note that if there is no value to the key in credentials.xml, so just the value of the key will be returned as a result and you probably will get the connection error.**
 
 The usage of this class is the following: 
 ```python
@@ -10,4 +10,4 @@ mailSender.set_attachment([configs.logs_dir / logfilename])
 mailSender.send_message()
 ``` 
 
-**Please note that for now, this class can send emails only from gmail domain. The recipient can have any domain 
+**Please note that for now, this class can send emails only from gmail domain. The recipient can have any domain**
