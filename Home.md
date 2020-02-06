@@ -1,6 +1,6 @@
 Welcome to the TextParser2 wiki!
 
-Globally the work of this program is divided on 3 logic parts:
+Globally the work of this program is divided on 3 stages:
 1. Extracting data from outer source. In our case it is given .xls file (https://github.com/vovapasko/TextParser2/blob/master/res/Dovidnyk_NPP_Irmis.xls). Also at this stage should be generated filenames of external .xlm providers' files the data from which should be extracted further.
 2. Parsing data from external .xml files (described above) and handling them according to the task. As a output data on this stage we should have Python dict which is ready for writing to final .xml file. 
 3. Writing handled data to final .xml file.
