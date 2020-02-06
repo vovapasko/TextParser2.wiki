@@ -9,3 +9,5 @@ mailSender.set_content(content)
 mailSender.set_attachment([configs.logs_dir / logfilename])
 mailSender.send_message()
 ``` 
+
+**Please note that for now, this class can send emails only from gmail domain. The recipient can have any domain 
