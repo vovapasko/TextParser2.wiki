@@ -9,7 +9,7 @@
 
 **Additional information**
 * [Send data to server](#)
-* [Send mail](#)
+* [Send email](#)
 * [Bash for running file on linux](#)
 * [Emergency mode](#)
 * [Important files](#)
