@@ -9,5 +9,9 @@ mailSender.set_content(content)
 mailSender.set_attachment([configs.logs_dir / logfilename])
 mailSender.send_message()
 ``` 
-
+To activate sending email set the appropriate flag in main function to `True`
+```python
+start(par_datetime=custom_datetime, write_to_server=False, send_mail=True, emergency_mode=False)
+```
 **Please note that for now, this class can send emails only from gmail domain. The recipient can have any domain**
+**Mail is sent only if there are values that are more than boundary values.**
