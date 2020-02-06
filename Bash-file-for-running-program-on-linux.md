@@ -1,0 +1,1 @@
+The file `run.sh` is located in the root directory of the program. [run.sh](https://github.com/vovapasko/TextParser2/blob/master/run.sh) initializes the venv in the same root directory of the program and installs all necessary libraries from `requirements.txt`. If venv exists, it just runs the program.
