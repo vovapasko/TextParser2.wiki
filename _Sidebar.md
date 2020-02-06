@@ -1,3 +1,14 @@
 **Wiki**
 
 * [Home](https://github.com/vovapasko/TextParser2/wiki)
+
+**Main stages**
+* [First stage. Extracting data](#)
+* [Second stage. Handling data](#)
+* [Third stage. Formatting final .xml file](#)
+
+**Additional information**
+* [Send data to server](#)
+* [Send mail](#)
+* [Emergency mode](#)
+
