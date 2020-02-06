@@ -10,6 +10,6 @@
 **Additional information**
 * [Send data to server](https://github.com/vovapasko/TextParser2/wiki/Send-data-to-the-server)
 * [Send email](https://github.com/vovapasko/TextParser2/wiki/Send-email)
-* [Bash for running file on linux](#)
+* [Bash file for running file on linux](#)
 * [Emergency mode](#)
 * [Important files](#)
