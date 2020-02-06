@@ -1,0 +1,3 @@
+The file of this code is in [ServerWriter.py](https://github.com/vovapasko/TextParser2/blob/master/tools/ServerWriter.py)
+It takes all important data from [res/credentials.xml](https://github.com/vovapasko/TextParser2/blob/master/res/credentials.xml). The main fields initializer uses `get_data_from_cred(key, subroot)` function from [tools.py](https://github.com/vovapasko/TextParser2/blob/b943aa4280b01ef7599f46b32779ddb66df06628/tools/tools.py#L42)
+**Please note that if there is no value to the key in credentials.xml, so just the value of the key will be returned as a result and you probably will get the connection error**
