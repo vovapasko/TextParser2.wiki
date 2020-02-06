@@ -7,4 +7,5 @@ Globally the work of this program is divided on 3 logic parts:
 
 According to the task there are also some additional logical parts of the program: 
 * A module to write data to the sftp server
-* 
+* A module to send email about excess of the value form provider if emergency mode is turned off
+* Bash script for simpler running venv and program
