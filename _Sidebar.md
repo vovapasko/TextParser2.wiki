@@ -5,7 +5,7 @@
 **Main stages**
 * [First stage. Extracting data](https://github.com/vovapasko/TextParser2/wiki/First-stage.-Extracting-data)
 * [Second stage. Handling data](https://github.com/vovapasko/TextParser2/wiki/Second-stage.-Handling-data)
-* [Third stage. Formatting final .xml file](#)
+* [Third stage. Formatting final .xml file](https://github.com/vovapasko/TextParser2/wiki/Third-stage.-Formatting-final-.xml-file)
 
 **Additional information**
 * [Send data to server](#)
