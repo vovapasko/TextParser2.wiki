@@ -12,7 +12,4 @@
 * [Send mail](#)
 * [Bash for running file on linux](#)
 * [Emergency mode](#)
-
-**Important files**
-* [credentials.xml](#)
-* [configs.py](#)
+* [Important files](#)
