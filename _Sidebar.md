@@ -13,3 +13,5 @@
 * [Emergency mode](#)
 
 **Important files**
+* [credentials.xml](#)
+* [configs.py](#)
