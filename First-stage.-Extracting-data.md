@@ -1,1 +1,4 @@
-Test
+The purpose of this stage is to prepare base data for correct further working of the program. We need data from excel file and from external .xls files, which are loaded on the server. As if we always have excel file, but not always have external .xls files we only generate their filenames here, because the templates for them is always the same. But for handling the data of these files and checking whether they are present on the server or not will be responsible the second stage of this program. 
+
+* In file [excel_tools.py](https://github.com/vovapasko/TextParser2/blob/master/tools/excel_tools.py) you can find all you need for extracting data from excel file.
+* In file [filename_generator.py](https://github.com/vovapasko/TextParser2/blob/master/tools/filename_generators.py#L13) [this function](https://github.com/vovapasko/TextParser2/blob/2a14fe56b524c592679c964e94424dd9f459c34d/tools/filename_generators.py#L13) generates the external .xml filenames.
