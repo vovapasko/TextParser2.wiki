@@ -12,4 +12,4 @@
 * [Send email](https://github.com/vovapasko/TextParser2/wiki/Send-email)
 * [Bash file for running program on linux](https://github.com/vovapasko/TextParser2/wiki/Bash-file-for-running-program-on-linux)
 * [Emergency mode](https://github.com/vovapasko/TextParser2/wiki/Emergency-mode#)
-* [Important files](#)
+* [Important files](https://github.com/vovapasko/TextParser2/wiki/Important-files)
